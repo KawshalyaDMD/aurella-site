@@ -201,6 +201,16 @@ h1, h2, h3, .logo {
 .card p { color: var(--muted); font-size: 0.9rem; }
 
 /* ===== PACKAGES ===== */
+
+.pkg-price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin: 8px 0 18px;
+  letter-spacing: 0.5px;
+}
+
 .packages {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
